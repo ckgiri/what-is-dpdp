@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="What is DPDP? India's data protection law, explained for everyone." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#12355b"/>
+<text x="60" y="150" font-size="64" font-weight="700" fill="#fff">What is DPDP?</text>
+<text x="60" y="205" font-size="24" fill="#cfe0f2">India's data protection law,</text>
+<text x="60" y="238" font-size="24" fill="#cfe0f2">explained for everyone</text>
+<g font-size="22" fill="#fff">
+<rect x="640" y="56" width="500" height="52" rx="10" fill="#1f4e80"/><text x="664" y="89">See what a company knows about you</text>
+<rect x="640" y="122" width="500" height="52" rx="10" fill="#1f4e80"/><text x="664" y="155">Fix what is wrong</text>
+<rect x="640" y="188" width="500" height="52" rx="10" fill="#1f4e80"/><text x="664" y="221">Ask them to delete it</text>
+<rect x="640" y="254" width="500" height="52" rx="10" fill="#ffd36b"/><text x="664" y="287" fill="#3b2c00" font-weight="600">Change your mind at any time</text>
+</g>
+</svg>
